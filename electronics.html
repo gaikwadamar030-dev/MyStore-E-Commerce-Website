@@ -1,0 +1,474 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Electronics - MyStore</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+  <style>
+    body { background: #f8f9fa; }
+    .card img { height: 220px; object-fit: cover; }
+  </style>
+</head>
+<body>
+
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg navbar-dark bg-dark shadow sticky-top">
+    <div class="container">
+      <a class="navbar-brand fw-bold" href="index.html">MyStore</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="mobile.html">Mobiles</a></li>
+          <li class="nav-item"><a class="nav-link" href="laptop.html">Laptops</a></li>
+          <li class="nav-item"><a class="nav-link active" href="electronics.html">Electronics</a></li>
+           <li class="nav-item"><a class="nav-link" href="footwear.html">Footwear</a></li>
+          <li class="nav-item"><a class="nav-link" href="clothing.html">Clothing</a></li>
+          <li class="nav-item">
+            <a class="nav-link" href="cart.html">
+              Cart <span class="badge bg-primary ms-1" data-cart-count>0</span>
+            </a>
+          </li>
+          <li class="nav-item"><a class="nav-link" href="helpcenter.html">Help</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Electronics -->
+  <div class="container my-5">
+    <h2 class="mb-4 text-center fw-bold">Electronics</h2>
+    <div class="row g-4">
+      <!-- TV -->
+      <div class="col-md-4">
+        <div class="card shadow h-100">
+          <img src="smart_led.jpg" class="card-img-top" alt="TV">
+          <div class="card-body text-center">
+            <h5 class="card-title">Smart LED TV</h5>
+            <p class="fw-bold">₹31,999</p>
+            <a href="#"
+               class="btn btn-success"
+               data-add-to-cart
+               data-name="Smart LED TV"
+               data-price="31999"
+               data-image="smart_led.jpg">Add to Cart</a>
+          </div>
+        </div>
+      </div>
+      <!-- Headphones -->
+      <div class="col-md-4">
+        <div class="card shadow h-100">
+          <img src="sony-wh5.avif" class="card-img-top" alt="Headphones">
+          <div class="card-body text-center">
+            <h5 class="card-title">Sony WH-1000XM5</h5>
+            <p class="fw-bold">₹15,990</p>
+            <a href="#"
+               class="btn btn-success"
+               data-add-to-cart
+               data-name="Sony WH-1000XM5"
+               data-price="15990"
+               data-image="sony-wh5.avif">Add to Cart</a>
+          </div>
+        </div>
+      </div>
+      <!-- Camera -->
+      <div class="col-md-4">
+        <div class="card shadow h-100">
+          <img src="canon.jpeg" class="card-img-top" alt="Camera">
+          <div class="card-body text-center">
+            <h5 class="card-title">Canon DSLR</h5>
+            <p class="fw-bold">₹39,999</p>
+            <a href="#"
+               class="btn btn-success"
+               data-add-to-cart
+               data-name="Canon DSLR"
+               data-price="39999"
+               data-image="canon.jpeg">Add to Cart</a>
+          </div>
+        </div>
+      </div>
+      <!-- Smartwatch -->
+      <div class="col-md-4">
+        <div class="card shadow h-100">
+          <img src="apple_watch.jpg" class="card-img-top" alt="Smartwatch">
+          <div class="card-body text-center">
+            <h5 class="card-title">Apple Watch Series 8</h5>
+            <p class="fw-bold">₹3,499</p>
+            <a href="#"
+               class="btn btn-success"
+               data-add-to-cart
+               data-name="Apple Watch Series 8"
+               data-price="3499"
+               data-image="apple_watch.jpg">Add to Cart</a>
+          </div>
+        </div>
+      </div>
+      <!-- Speaker -->
+      <div class="col-md-4">
+        <div class="card shadow h-100">
+          <img src="jbl_speeker.jpeg" class="card-img-top" alt="Speaker">
+          <div class="card-body text-center">
+            <h5 class="card-title">JBL Bluetooth Speaker</h5>
+            <p class="fw-bold">₹8,999</p>
+            <a href="#"
+               class="btn btn-success"
+               data-add-to-cart
+               data-name="JBL Bluetooth Speaker"
+               data-price="8999"
+               data-image="jbl_speeker.jpeg">Add to Cart</a>
+          </div>
+        </div>
+      </div>
+      <!-- Tablet -->
+      <div class="col-md-4">
+        <div class="card shadow h-100">
+          <img src="ipad_pr.png" class="card-img-top" alt="Tablet">
+          <div class="card-body text-center">
+            <h5 class="card-title">iPad Pro</h5>
+            <p class="fw-bold">₹57,499</p>
+            <a href="#"
+               class="btn btn-success"
+               data-add-to-cart
+               data-name="iPad Pro"
+               data-price="57499"
+               data-image="ipad_pr.png">Add to Cart</a>
+          </div>
+        </div>
+      </div>
+      <!-- Bose Soundbar -->
+      <div class="col-md-4">
+        <div class="card shadow h-100">
+          <img src="https://images.unsplash.com/photo-1484704849700-f032a568e944?auto=format&fit=crop&w=600&q=80" class="card-img-top" alt="Soundbar">
+          <div class="card-body text-center">
+            <h5 class="card-title">Bose Smart Soundbar 600</h5>
+            <p class="fw-bold">₹49,990</p>
+            <a href="#"
+               class="btn btn-success"
+               data-add-to-cart
+               data-name="Bose Smart Soundbar 600"
+               data-price="49990"
+               data-image="https://images.unsplash.com/photo-1484704849700-f032a568e944?auto=format&fit=crop&w=600&q=80">Add to Cart</a>
+          </div>
+        </div>
+      </div>
+      <!-- GoPro -->
+      <div class="col-md-4">
+        <div class="card shadow h-100">
+          <img src="https://images.unsplash.com/photo-1470246973918-29a93221c455?auto=format&fit=crop&w=600&q=80" class="card-img-top" alt="Action Camera">
+          <div class="card-body text-center">
+            <h5 class="card-title">GoPro Hero 12 Black</h5>
+            <p class="fw-bold">₹49,500</p>
+            <a href="#"
+               class="btn btn-success"
+               data-add-to-cart
+               data-name="GoPro Hero 12 Black"
+               data-price="49500"
+               data-image="https://images.unsplash.com/photo-1470246973918-29a93221c455?auto=format&fit=crop&w=600&q=80">Add to Cart</a>
+          </div>
+        </div>
+      </div>
+      <!-- Philips Hue -->
+      <div class="col-md-4">
+        <div class="card shadow h-100">
+          <img src="https://images.unsplash.com/photo-1504208434309-cb69f4fe52b0?auto=format&fit=crop&w=600&q=80" class="card-img-top" alt="Smart Lights">
+          <div class="card-body text-center">
+            <h5 class="card-title">Philips Hue Starter Kit</h5>
+            <p class="fw-bold">₹16,999</p>
+            <a href="#"
+               class="btn btn-success"
+               data-add-to-cart
+               data-name="Philips Hue Starter Kit"
+               data-price="16999"
+               data-image="https://images.unsplash.com/photo-1504208434309-cb69f4fe52b0?auto=format&fit=crop&w=600&q=80">Add to Cart</a>
+          </div>
+        </div>
+      </div>
+      <!-- Nintendo Switch -->
+      <div class="col-md-4">
+        <div class="card shadow h-100">
+          <img src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?auto=format&fit=crop&w=600&q=80" class="card-img-top" alt="Gaming Console">
+          <div class="card-body text-center">
+            <h5 class="card-title">Nintendo Switch OLED</h5>
+            <p class="fw-bold">₹34,999</p>
+            <a href="#"
+               class="btn btn-success"
+               data-add-to-cart
+               data-name="Nintendo Switch OLED"
+               data-price="34999"
+               data-image="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?auto=format&fit=crop&w=600&q=80">Add to Cart</a>
+          </div>
+        </div>
+      </div>
+      <!-- Logitech Mouse -->
+      <div class="col-md-4">
+        <div class="card shadow h-100">
+          <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=600&q=80" class="card-img-top" alt="Mouse">
+          <div class="card-body text-center">
+            <h5 class="card-title">Logitech MX Master 3S</h5>
+            <p class="fw-bold">₹10,495</p>
+            <a href="#"
+               class="btn btn-success"
+               data-add-to-cart
+               data-name="Logitech MX Master 3S"
+               data-price="10495"
+               data-image="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=600&q=80">Add to Cart</a>
+          </div>
+        </div>
+      </div>
+      <!-- Amazon Echo -->
+      <div class="col-md-4">
+        <div class="card shadow h-100">
+          <img src="https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=600&q=80" class="card-img-top" alt="Smart Speaker">
+          <div class="card-body text-center">
+            <h5 class="card-title">Amazon Echo Dot (5th Gen)</h5>
+            <p class="fw-bold">₹4,999</p>
+            <a href="#"
+               class="btn btn-success"
+               data-add-to-cart
+               data-name="Amazon Echo Dot (5th Gen)"
+               data-price="4999"
+               data-image="https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=600&q=80">Add to Cart</a>
+          </div>
+        </div>
+      </div>
+      <!-- Kindle -->
+      <div class="col-md-4">
+        <div class="card shadow h-100">
+          <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=600&q=80" class="card-img-top" alt="E-reader">
+          <div class="card-body text-center">
+            <h5 class="card-title">Kindle Paperwhite Signature</h5>
+            <p class="fw-bold">₹17,999</p>
+            <a href="#"
+               class="btn btn-success"
+               data-add-to-cart
+               data-name="Kindle Paperwhite Signature"
+               data-price="17999"
+               data-image="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=600&q=80">Add to Cart</a>
+          </div>
+        </div>
+      </div>
+      <!-- Samsung Soundbar -->
+      <div class="col-md-4">
+        <div class="card shadow h-100">
+          <img src="https://images.unsplash.com/photo-1558002038-1055907df827?auto=format&fit=crop&w=600&q=80" class="card-img-top" alt="Soundbar">
+          <div class="card-body text-center">
+            <h5 class="card-title">Samsung Q990C Soundbar</h5>
+            <p class="fw-bold">₹79,990</p>
+            <a href="#"
+               class="btn btn-success"
+               data-add-to-cart
+               data-name="Samsung Q990C Soundbar"
+               data-price="79990"
+               data-image="https://images.unsplash.com/photo-1558002038-1055907df827?auto=format&fit=crop&w=600&q=80">Add to Cart</a>
+          </div>
+        </div>
+      </div>
+      <!-- Dyson Air Purifier -->
+      <div class="col-md-4">
+        <div class="card shadow h-100">
+          <img src="https://images.unsplash.com/photo-1481277542470-605612bd2d61?auto=format&fit=crop&w=600&q=80" class="card-img-top" alt="Air Purifier">
+          <div class="card-body text-center">
+            <h5 class="card-title">Dyson Pure Hot+Cool HP07</h5>
+            <p class="fw-bold">₹52,900</p>
+            <a href="#"
+               class="btn btn-success"
+               data-add-to-cart
+               data-name="Dyson Pure Hot+Cool HP07"
+               data-price="52900"
+               data-image="https://images.unsplash.com/photo-1481277542470-605612bd2d61?auto=format&fit=crop&w=600&q=80">Add to Cart</a>
+          </div>
+        </div>
+      </div>
+      <!-- Belkin Power Bank -->
+      <div class="col-md-4">
+        <div class="card shadow h-100">
+          <img src="https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=600&q=80" class="card-img-top" alt="Power Bank">
+          <div class="card-body text-center">
+            <h5 class="card-title">Belkin BoostCharge 20K</h5>
+            <p class="fw-bold">₹4,499</p>
+            <a href="#"
+               class="btn btn-success"
+               data-add-to-cart
+               data-name="Belkin BoostCharge 20K"
+               data-price="4499"
+               data-image="https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=600&q=80">Add to Cart</a>
+          </div>
+        </div>
+      </div>
+      <!-- Meta Quest -->
+      <div class="col-md-4">
+        <div class="card shadow h-100">
+          <img src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?auto=format&fit=crop&w=600&q=80" class="card-img-top" alt="VR Headset">
+          <div class="card-body text-center">
+            <h5 class="card-title">Meta Quest 3</h5>
+            <p class="fw-bold">₹57,999</p>
+            <a href="#"
+               class="btn btn-success"
+               data-add-to-cart
+               data-name="Meta Quest 3"
+               data-price="57999"
+               data-image="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?auto=format&fit=crop&w=600&q=80">Add to Cart</a>
+          </div>
+        </div>
+      </div>
+      <!-- LG Monitor -->
+      <div class="col-md-4">
+        <div class="card shadow h-100">
+          <img src="https://images.unsplash.com/photo-1472437774355-71ab6752b434?auto=format&fit=crop&w=600&q=80" class="card-img-top" alt="Monitor">
+          <div class="card-body text-center">
+            <h5 class="card-title">LG Ultragear 32" 4K Monitor</h5>
+            <p class="fw-bold">₹69,999</p>
+            <a href="#"
+               class="btn btn-success"
+               data-add-to-cart
+               data-name='LG Ultragear 32" 4K Monitor'
+               data-price="69999"
+               data-image="https://images.unsplash.com/photo-1472437774355-71ab6752b434?auto=format&fit=crop&w=600&q=80">Add to Cart</a>
+          </div>
+        </div>
+      </div>
+      <!-- Garmin Watch -->
+      <div class="col-md-4">
+        <div class="card shadow h-100">
+          <img src="https://images.unsplash.com/photo-1503602642458-232111445657?auto=format&fit=crop&w=600&q=80" class="card-img-top" alt="Smartwatch">
+          <div class="card-body text-center">
+            <h5 class="card-title">Garmin Forerunner 965</h5>
+            <p class="fw-bold">₹62,999</p>
+            <a href="#"
+               class="btn btn-success"
+               data-add-to-cart
+               data-name="Garmin Forerunner 965"
+               data-price="62999"
+               data-image="https://images.unsplash.com/photo-1503602642458-232111445657?auto=format&fit=crop&w=600&q=80">Add to Cart</a>
+          </div>
+        </div>
+      </div>
+      <!-- Tile Pro -->
+      <div class="col-md-4">
+        <div class="card shadow h-100">
+          <img src="https://images.unsplash.com/photo-1434493789847-2f02dc6ca35d?auto=format&fit=crop&w=600&q=80" class="card-img-top" alt="Tracker">
+          <div class="card-body text-center">
+            <h5 class="card-title">Tile Pro (2024)</h5>
+            <p class="fw-bold">₹3,999</p>
+            <a href="#"
+               class="btn btn-success"
+               data-add-to-cart
+               data-name="Tile Pro (2024)"
+               data-price="3999"
+               data-image="https://images.unsplash.com/photo-1434493789847-2f02dc6ca35d?auto=format&fit=crop&w=600&q=80">Add to Cart</a>
+          </div>
+        </div>
+      </div>
+      <!-- Bose QC Ultra -->
+      <div class="col-md-4">
+        <div class="card shadow h-100">
+          <img src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?auto=format&fit=crop&w=600&q=80" class="card-img-top" alt="Headphones">
+          <div class="card-body text-center">
+            <h5 class="card-title">Bose QuietComfort Ultra</h5>
+            <p class="fw-bold">₹34,499</p>
+            <a href="#"
+               class="btn btn-success"
+               data-add-to-cart
+               data-name="Bose QuietComfort Ultra"
+               data-price="34499"
+               data-image="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?auto=format&fit=crop&w=600&q=80">Add to Cart</a>
+          </div>
+        </div>
+      </div>
+      <!-- Razer Mouse
+      <div class="col-md-4">
+        <div class="card shadow h-100">
+          <img src="https://images.unsplash.com/photo-1527443224154-c4a3942d3efe?auto=format&fit=crop&w=600&q=80" class="card-img-top" alt="Gaming Mouse">
+          <div class="card-body text-center">
+            <h5 class="card-title">Razer Basilisk V3 Pro</h5>
+            <p class="fw-bold">₹18,999</p>
+            <a href="#"
+               class="btn btn-success"
+               data-add-to-cart
+               data-name="Razer Basilisk V3 Pro"
+               data-price="18999"
+               data-image="https://images.unsplash.com/photo-1527443224154-c4a3942d3efe?auto=format&fit=crop&w=600&q=80">Add to Cart</a>
+          </div>
+        </div>
+      </div> -->
+      <!-- Insta360 -->
+      <div class="col-md-4">
+        <div class="card shadow h-100">
+          <img src="https://images.unsplash.com/photo-1484704849700-f032a568e944?auto=format&fit=crop&w=600&q=80" class="card-img-top" alt="360 Camera">
+          <div class="card-body text-center">
+            <h5 class="card-title">Insta360 X3</h5>
+            <p class="fw-bold">₹38,990</p>
+            <a href="#"
+               class="btn btn-success"
+               data-add-to-cart
+               data-name="Insta360 X3"
+               data-price="38990"
+               data-image="https://images.unsplash.com/photo-1484704849700-f032a568e944?auto=format&fit=crop&w=600&q=80">Add to Cart</a>
+          </div>
+        </div>
+      </div>
+      <!-- Epson Printer
+      <div class="col-md-4">
+        <div class="card shadow h-100">
+          <img src="https://images.unsplash.com/photo-1508873699372-7aeab60b44e4?auto=format&fit=crop&w=600&q=80" class="card-img-top" alt="Printer">
+          <div class="card-body text-center">
+            <h5 class="card-title">Epson EcoTank L3250</h5>
+            <p class="fw-bold">₹18,499</p>
+            <a href="#"
+               class="btn btn-success"
+               data-add-to-cart
+               data-name="Epson EcoTank L3250"
+               data-price="18499"
+               data-image="https://images.unsplash.com/photo-1508873699372-7aeab60b44e4?auto=format&fit=crop&w=600&q=80">Add to Cart</a>
+          </div>
+        </div>
+      </div> -->
+      <!-- TP-Link Mesh -->
+      <div class="col-md-4">
+        <div class="card shadow h-100">
+          <img src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?auto=format&fit=crop&w=600&q=80" class="card-img-top" alt="Router">
+          <div class="card-body text-center">
+            <h5 class="card-title">TP-Link Deco X55 Mesh</h5>
+            <p class="fw-bold">₹19,999</p>
+            <a href="#"
+               class="btn btn-success"
+               data-add-to-cart
+               data-name="TP-Link Deco X55 Mesh"
+               data-price="19999"
+               data-image="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?auto=format&fit=crop&w=600&q=80">Add to Cart</a>
+          </div>
+        </div>
+      </div>
+      <!-- Anker Projector -->
+      <div class="col-md-4">
+        <div class="card shadow h-100">
+          <img src="https://images.unsplash.com/photo-1489515217757-5fd1be406fef?auto=format&fit=crop&w=600&q=80" class="card-img-top" alt="Projector">
+          <div class="card-body text-center">
+            <h5 class="card-title">Anker Nebula Capsule 3</h5>
+            <p class="fw-bold">₹54,990</p>
+            <a href="#"
+               class="btn btn-success"
+               data-add-to-cart
+               data-name="Anker Nebula Capsule 3"
+               data-price="54990"
+               data-image="https://images.unsplash.com/photo-1489515217757-5fd1be406fef?auto=format&fit=crop&w=600&q=80">Add to Cart</a>
+          </div>
+        </div>
+      </div>
+      </div>
+      </div>
+
+        <!-- Footer -->
+  <footer class="bg-dark text-light text-center p-3" data-site-footer>
+    <div class="container">
+      <p class="mb-0 small">Loading footer...</p>
+    </div>
+  </footer>
+  
+      <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="assets/js/app.js"></script>
+    </body>
+</html>

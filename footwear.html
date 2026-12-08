@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Footwear - MyStore</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+  <style>
+    body { background: #f8f9fa; font-family: 'Segoe UI', sans-serif; }
+    .card img { height: 220px; object-fit: cover; }
+    .badge-new { background: #ff6b6b; }
+  </style>
+</head>
+<body>
+
+  <nav class="navbar navbar-expand-lg navbar-dark bg-dark shadow sticky-top">
+    <div class="container">
+      <a class="navbar-brand fw-bold" href="index.html">MyStore</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="mobile.html">Mobiles</a></li>
+          <li class="nav-item"><a class="nav-link" href="laptop.html">Laptops</a></li>
+          <li class="nav-item"><a class="nav-link" href="electronics.html">Electronics</a></li>
+          <li class="nav-item"><a class="nav-link" href="cart.html">Cart</a></li>
+          <li class="nav-item"><a class="nav-link active" href="footwear.html">Footwear</a></li>
+          <li class="nav-item"><a class="nav-link" href="clothing.html">Clothing</a></li>
+          <li class="nav-item"><a class="nav-link" href="login.html">Login</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <div class="container my-5">
+    <div class="d-flex justify-content-between align-items-center flex-wrap gap-3 mb-4">
+      <div>
+        <p class="text-muted mb-0">Step up your style</p>
+        <h2 class="fw-bold mb-0">Footwear Collection</h2>
+      </div>
+      <div class="btn-group" role="group">
+        <button class="btn btn-outline-primary">All</button>
+        <button class="btn btn-outline-primary">Men</button>
+        <button class="btn btn-outline-primary">Women</button>
+        <button class="btn btn-outline-primary">Kids</button>
+      </div>
+    </div>
+
+    <div class="row g-4">
+      <!-- Nike -->
+      <div class="col-sm-6 col-lg-4">
+        <div class="card shadow h-100">
+          <img src="f i1.jpg" class="card-img-top" alt="Nike Pegasus">
+          <div class="card-body text-center">
+            <h5 class="card-title">Neeman's PureWhoosh</h5>
+            <p class="fw-bold">₹1,495</p>
+            <a href="#"
+               class="btn btn-success"
+               data-add-to-cart
+               data-name="Nike Air Zoom Pegasus 40"
+               data-price="11495"
+               data-image="https://images.unsplash.com/photo-1528701800489-20be3c35d8da?auto=format&fit=crop&w=800&q=80">Add to Cart</a>
+          </div>
+        </div>
+      </div>
+      <!-- Adidas -->
+      <div class="col-sm-6 col-lg-4">
+        <div class="card shadow h-100">
+          <img src="fi2.jpg" class="card-img-top" alt="Adidas Ultraboost">
+          <div class="card-body text-center">
+            <h5 class="card-title">Centrino Sandals for Men </h5>
+            <p class="fw-bold">₹999</p>
+            <a href="#"
+               class="btn btn-success"
+               data-add-to-cart
+               data-name="Adidas Ultraboost Light"
+               data-price="15999"
+               data-image="https://images.unsplash.com/photo-1518005020951-eccb494ad742?auto=format&fit=crop&w=800&q=80">Add to Cart</a>
+          </div>
+        </div>
+      </div>
+      <!-- Puma -->
+      <div class="col-sm-6 col-lg-4">
+        <div class="card shadow h-100">
+          <img src="fi3.jpg" class="card-img-top" alt="Puma RS-X">
+          <div class="card-body text-center">
+            <h5 class="card-title">Centrino Sandals for Men </h5>
+            <p class="fw-bold">₹899</p>
+            <a href="#"
+               class="btn btn-success"
+               data-add-to-cart
+               data-name="Puma RS-X³ Puzzle"
+               data-price="9499"
+               data-image="fi3">Add to Cart</a>
+          </div>
+        </div>
+      </div>
+      <!-- Reebok -->
+      <div class="col-sm-6 col-lg-4">
+        <div class="card shadow h-100">
+          <img src="fi4.jpg" class="card-img-top" alt="Reebok Nano">
+          <div class="card-body text-center">
+            <h5 class="card-title">Centrino Men's Thong Sandals</h5>
+            <p class="fw-bold">₹849</p>
+            <a href="#"
+               class="btn btn-success"
+               data-add-to-cart
+               data-name="Reebok Nano X3"
+               data-price="12499"
+               data-image="https://images.unsplash.com/photo-1521335629791-ce4aec67dd47?auto=format&fit=crop&w=800&q=80">Add to Cart</a>
+          </div>
+        </div>
+      </div>
+      <!-- Skechers -->
+      <div class="col-sm-6 col-lg-4">
+        <div class="card shadow h-100">
+          <img src="fi5.jpg" class="card-img-top" alt="Skechers">
+          <div class="card-body text-center">
+            <h5 class="card-title">Centrino Sandals for Men</h5>
+            <p class="fw-bold">₹759</p>
+            <a href="#"
+               class="btn btn-success"
+               data-add-to-cart
+               data-name="Skechers Go Walk 6"
+               data-price="7999"
+               data-image="https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?auto=format&fit=crop&w=800&q=80">Add to Cart</a>
+          </div>
+        </div>
+      </div>
+      <!-- New Balance -->
+      <div class="col-sm-6 col-lg-4">
+        <div class="card shadow h-100">
+          <img src="fi6.jpg" class="card-img-top" alt="New Balance">
+          <div class="card-body text-center">
+            <h5 class="card-title">TRASE Stylish Wedges Sandals For Women</h5>
+            <p class="fw-bold">₹499</p>
+            <a href="#"
+               class="btn btn-success"
+               data-add-to-cart
+               data-name="New Balance 1080v13"
+               data-price="14499"
+               data-image="https://images.unsplash.com/photo-1505238680356-667803448bb6?auto=format&fit=crop&w=800&q=80">Add to Cart</a>
+          </div>
+        </div>
+      </div>
+      <!-- ASICS -->
+      <div class="col-sm-6 col-lg-4">
+        <div class="card shadow h-100">
+          <img src="fi7.jpg" class="card-img-top" alt="ASICS">
+          <div class="card-body text-center">
+            <h5 class="card-title">TRASE Snug Steps Women </h5>
+            <p class="fw-bold">₹909</p>
+            <a href="#"
+               class="btn btn-success"
+               data-add-to-cart
+               data-name="ASICS Gel-Kayano 30"
+               data-price="18999"
+               data-image="https://images.unsplash.com/photo-1509114397022-ed747cca3f65?auto=format&fit=crop&w=800&q=80">Add to Cart</a>
+          </div>
+        </div>
+      </div>
+      <!-- Converse -->
+      <div class="col-sm-6 col-lg-4">
+        <div class="card shadow h-100">
+          <img src="fi8.jpg" class="card-img-top" alt="Converse">
+          <div class="card-body text-center">
+            <h5 class="card-title">TRASE Women's</h5>
+            <p class="fw-bold">₹799</p>
+            <a href="#"
+               class="btn btn-success"
+               data-add-to-cart
+               data-name="Converse Chuck 70"
+               data-price="5499"
+               data-image="https://images.unsplash.com/photo-1485518882345-15568b007407?auto=format&fit=crop&w=800&q=80">Add to Cart</a>
+          </div>
+        </div>
+      </div>
+      <!-- Vans -->
+      <div class="col-sm-6 col-lg-4">
+        <div class="card shadow h-100">
+          <img src="fi9.jpg" class="card-img-top" alt="Vans">
+          <div class="card-body text-center">
+            <h5 class="card-title">BRUTON Men's Sports Running</h5>
+            <p class="fw-bold">₹1,099</p>
+            <a href="#"
+               class="btn btn-success"
+               data-add-to-cart
+               data-name="Vans Old Skool"
+               data-price="4999"
+               data-image="https://images.unsplash.com/photo-1491553895911-0055eca6402d?auto=format&fit=crop&w=800&q=80">Add to Cart</a>
+          </div>
+        </div>
+      </div>
+      <!-- Under Armour -->
+      <div class="col-sm-6 col-lg-4">
+        <div class="card shadow h-100">
+          <img src="fi11.jpg" class="card-img-top" alt="UA HOVR">
+          <div class="card-body text-center">
+            <h5 class="card-title">AVANT Men's SpartanX Running Shoes 3</h5>
+            <p class="fw-bold">₹799</p>
+            <a href="#"
+               class="btn btn-success"
+               data-add-to-cart
+               data-name="Under Armour HOVR Phantom 3"
+               data-price="12799"
+               data-image="https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=800&q=80">Add to Cart</a>
+          </div>
+        </div>
+      </div>
+      <!-- Woodland -->
+      <div class="col-sm-6 col-lg-4">
+        <div class="card shadow h-100">
+          <img src="fi12.jpg" class="card-img-top" alt="Woodland Boots">
+          <div class="card-body text-center">
+            <h5 class="card-title">HOOH Light-Up Sneakers for Kids,</h5>
+            <p class="fw-bold">₹599</p>
+            <a href="#"
+               class="btn btn-success"
+               data-add-to-cart
+               data-name="Woodland Leather Boots"
+               data-price="7299"
+               data-image="https://images.unsplash.com/photo-1441986300917-64674bd600d8?auto=format&fit=crop&w=800&q=80">Add to Cart</a>
+          </div>
+        </div>
+      </div>
+      <!-- Bata -->
+      <div class="col-sm-6 col-lg-4">
+        <div class="card shadow h-100">
+          <img src="fi14.jpg" class="card-img-top" alt="Bata Power">
+          <div class="card-body text-center">
+            <h5 class="card-title">HEALTH FIT Comfortable & LightWeight</h5>
+            <p class="fw-bold">₹1,299</p>
+            <a href="#"
+               class="btn btn-success"
+               data-add-to-cart
+               data-name="Bata Power Running Shoes"
+               data-price="3299"
+               data-image="https://images.unsplash.com/photo-1421941027568-40ab08ee5592?auto=format&fit=crop&w=800&q=80">Add to Cart</a>
+          </div>
+        </div>
+      </div>
+      <!-- Red Tape -->
+      <div class="col-sm-6 col-lg-4">
+        <div class="card shadow h-100">
+          <img src="fi15.jpg" class="card-img-top" alt="Red Tape">
+          <div class="card-body text-center">
+            <h5 class="card-title">DOCTOR EXTRA SOFT</h5>
+            <p class="fw-bold">₹699</p>
+            <a href="#"
+               class="btn btn-success"
+               data-add-to-cart
+               data-name="Red Tape Derby Shoes"
+               data-price="4499"
+               data-image="https://images.unsplash.com/photo-1482849297070-0a1571c7b574?auto=format&fit=crop&w=800&q=80">Add to Cart</a>
+          </div>
+        </div>
+      </div>
+      <!-- Crocs -->
+      <div class="col-sm-6 col-lg-4">
+        <div class="card shadow h-100">
+          <img src="https://images.unsplash.com/photo-1460353581641-37baddab0fa2?auto=format&fit=crop&w=800&q=80" class="card-img-top" alt="Crocs">
+          <div class="card-body text-center">
+            <h5 class="card-title">Crocs Classic Clog</h5>
+            <p class="fw-bold">₹2,999</p>
+            <a href="#"
+               class="btn btn-success"
+               data-add-to-cart
+               data-name="Crocs Classic Clog"
+               data-price="2999"
+               data-image="https://images.unsplash.com/photo-1460353581641-37baddab0fa2?auto=format&fit=crop&w=800&q=80">Add to Cart</a>
+          </div>
+        </div>
+      </div>
+      <!-- Hush Puppies -->  
+      
+    <div class="col-sm-6 col-lg-4">
+        <div class="card shadow h-100">
+          <img src="fi13.jpg" class="card-img-top" alt="Crocs">
+          <div class="card-body text-center">
+            <h5 class="card-title">ARETTO Expanding Kids Shoes</h5>
+            <p class="fw-bold">₹1,999</p>
+            <a href="#"
+               class="btn btn-success"
+               data-add-to-cart
+               data-name="Crocs Classic Clog"
+               data-price="2999"
+               data-image="https://images.unsplash.com/photo-1460353581641-37baddab0fa2?auto=format&fit=crop&w=800&q=80">Add to Cart</a>
+          </div>
+        </div>
+      </div>
+  <footer class="bg-dark text-light text-center p-3" data-site-footer>
+    <div class="container">
+      <p class="mb-0 small">Loading footer...</p>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="assets/js/app.js"></script>
+</body>
+</html>
