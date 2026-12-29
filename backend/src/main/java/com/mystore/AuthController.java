@@ -25,11 +25,13 @@ public class AuthController {
   return Map.of("id",customer.id,"name",customer.name);
  }
  @PostMapping("/login")
- public Map<String,Object> login(@RequestBody Credentials input,HttpSession session) {
+ public Map<String,Object> login(@RequestBody Credentials input,jakarta.servlet.http.HttpServletRequest request) {
   if(input.email()==null || input.password()==null || input.password().getBytes(java.nio.charset.StandardCharsets.UTF_8).length>72) throw new ResponseStatusException(HttpStatus.UNAUTHORIZED);
   Customer customer=customers.findByEmail(input.email().trim().toLowerCase(Locale.ROOT)).orElseThrow(()->new ResponseStatusException(HttpStatus.UNAUTHORIZED));
   if(!encoder.matches(input.password(),customer.passwordHash)) throw new ResponseStatusException(HttpStatus.UNAUTHORIZED);
-  session.invalidate();
+  var session=request.getSession(false);
+  if(session!=null) session.invalidate();
+  request.getSession(true).setAttribute("customerId",customer.id);
   return Map.of("id",customer.id,"name",customer.name);
  }
 }
