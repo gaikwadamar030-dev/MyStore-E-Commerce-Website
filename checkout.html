@@ -19,20 +19,21 @@
     <a href="wishlist.html">Wishlist</a>
     <a href="cart.html">Cart (<span id="cart-count">0</span>)</a>
     <a href="orders.html">Orders</a>
-    <a href="login.html" id="account-link">Profile</a>
+    <a href="login.html" id="account-link">Sign in</a>
   </nav>
 </header>
 <main>
+  <p id="app-status" role="status" hidden></p>
   <h1>Checkout</h1>
-  <p class="muted">Demo checkout — no real payment or delivery. Use sample details only.</p>
+  <p class="muted">Demo checkout — orders are saved to the database, but no real payment or delivery occurs. Use sample delivery details only.</p>
   <div class="two-columns">
     <form id="checkout-form" class="panel">
       <h2>Delivery details</h2>
-      <label>Name <input id="customer" required autocomplete="name"></label>
-      <label>Email <input type="email" required></label>
-      <label>Phone <input type="tel" pattern="[0-9]{10}" required title="Enter a 10-digit phone number"></label>
-      <label>Address <textarea required rows="3"></textarea></label>
-      <label>PIN code <input inputmode="numeric" pattern="[0-9]{6}" required></label>
+      <label>Name <input id="customer" maxlength="60" required autocomplete="name"></label>
+      <label>Email <input id="customer-email" type="email" maxlength="254" required></label>
+      <label>Phone <input id="customer-phone" type="tel" pattern="[0-9]{10}" required title="Enter a 10-digit phone number"></label>
+      <label>Address <textarea id="customer-address" required maxlength="500" rows="3"></textarea></label>
+      <label>PIN code <input id="customer-pin" inputmode="numeric" pattern="[0-9]{6}" required></label>
       <label>Payment method <select id="payment" required><option value="Demo COD">Cash on delivery (demo)</option><option value="Demo UPI">UPI (demo only)</option></select></label>
       <button class="button" type="submit" id="place-order">Place demo order</button>
       <p id="checkout-message" role="status"></p>
@@ -41,7 +42,6 @@
   </div>
 </main>
 <footer><p>MyStore — Learning project · <a href="helpcenter.html">Help Center</a></p></footer>
-<script src="products.js"></script>
 <script src="script.js"></script>
 </body>
 </html>

@@ -57,3 +57,4 @@ summary { cursor: pointer; font-weight: bold; }
   .category-grid, .product-grid { grid-template-columns: repeat(auto-fit, minmax(145px, 1fr)); }
   .product-card { padding: 12px; }
 }
+#app-status { background: #e1f0ef; border: 1px solid #146b65; border-radius: 6px; padding: 12px; }

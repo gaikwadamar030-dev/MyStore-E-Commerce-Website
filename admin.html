@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Admin | MyStore</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <a class="brand" href="index.html">MyStore</a>
+  <nav><a href="index.html">Home</a><a href="cart.html">Cart (<span id="cart-count">0</span>)</a><a href="orders.html">Orders</a><a href="login.html" id="account-link">Sign in</a></nav>
+</header>
+<main>
+  <h1>Manage products</h1>
+  <p id="app-status" role="status" hidden></p>
+  <div class="two-columns" id="admin-panel" hidden>
+    <section class="panel">
+      <h2>Product details</h2>
+      <form id="admin-form">
+        <input type="hidden" id="product-id">
+        <label>Name <input id="product-name" maxlength="120" required></label>
+        <label>Price (₹) <input id="product-price" type="number" min="1" max="10000000" required></label>
+        <label>Category <select id="product-category"><option>Mobiles</option><option>Laptops</option><option>Electronics</option><option>Footwear</option><option>Clothing</option></select></label>
+        <label>Image filename (optional) <input id="product-image" maxlength="120" placeholder="e.g. iphone14.jpeg"></label>
+        <label>Stock <input id="product-stock" type="number" min="0" max="100000" value="10" required></label>
+        <label>Visibility <select id="product-active"><option value="true">Visible</option><option value="false">Archived</option></select></label>
+        <div class="actions"><button type="submit">Save product</button><button id="admin-clear" type="button" class="secondary">New product</button></div>
+      </form>
+    </section>
+    <section>
+      <label>Search inventory <input id="admin-search" placeholder="Name or category"></label>
+      <div id="admin-products"></div>
+    </section>
+  </div>
+</main>
+<footer><p>MyStore — Learning project · <a href="helpcenter.html">Help Center</a></p></footer>
+<script src="script.js"></script>
+</body>
+</html>

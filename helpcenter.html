@@ -19,20 +19,20 @@
     <a href="wishlist.html">Wishlist</a>
     <a href="cart.html">Cart (<span id="cart-count">0</span>)</a>
     <a href="orders.html">Orders</a>
-    <a href="login.html" id="account-link">Profile</a>
+    <a href="login.html" id="account-link">Sign in</a>
   </nav>
 </header>
 <main>
+  <p id="app-status" role="status" hidden></p>
   <h1>Help Center</h1>
   <section class="panel">
     <details><summary>How do I add a product?</summary><p>Open a product category and select Add to cart. You can change its quantity in the cart.</p></details>
     <details><summary>Can I save items for later?</summary><p>Use the Wishlist button on any product, then visit your Wishlist page.</p></details>
     <details><summary>Does the checkout accept real payments?</summary><p>No. This project is a local learning demo. No payments, delivery or real orders are processed.</p></details>
-    <details><summary>Where are my orders saved?</summary><p>In your browser using localStorage. Clearing browser storage removes them.</p></details>
+    <details><summary>Where are my orders saved?</summary><p>In the MySQL database under your account. Sign in again to see them.</p></details>
   </section>
 </main>
 <footer><p>MyStore — Learning project · <a href="helpcenter.html">Help Center</a></p></footer>
-<script src="products.js"></script>
 <script src="script.js"></script>
 </body>
 </html>
